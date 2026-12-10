@@ -23,9 +23,9 @@ flowchart TD
 
 An exercise can match more than one muscle group. I added a check on exercise IDs so that one movement does not appear twice in the same session. When suitable options still run short, the planner can return a smaller session with a warning.
 
-![First push session in the generated strength programme](docs/images/planner.png)
+<img src="docs/images/planner.png" alt="First push session in the generated strength programme" width="360">
 
-I developed the workout planner and its interface in a four-person AUT project. For a synthetic intermediate user training three days a week with a resistance band, the planner generated a 12-week strength programme. The screenshot shows the first day’s push exercises.
+For a synthetic intermediate user training three days a week with a resistance band, the planner generated a 12-week strength programme. The screenshot shows the first day’s push exercises.
 
 Captured from the Release planner screen rendered with React Native Web. The exercise catalogue, account and Firebase services were simulated.
 
