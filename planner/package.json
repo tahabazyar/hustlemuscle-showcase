@@ -1,0 +1,7 @@
+{
+  "name": "hustlemuscle-planner",
+  "private": true,
+  "scripts": { "test": "jest" },
+  "dependencies": { "firebase": "^11.6.1" },
+  "devDependencies": { "@babel/preset-env": "^7.25.0", "babel-jest": "^29.7.0", "jest": "^29.7.0" }
+}

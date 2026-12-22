@@ -39,6 +39,10 @@ An exercise can match more than one muscle group. I added a check on exercise ID
 
 Users can swap any exercise for another that trains the same muscle with their equipment. The swap carries through to the upcoming dates in the workout log, while completed workouts stay as they were.
 
+## Read the code
+
+The [planner source and its tests](planner/) are in this repository: start with [`planGenerator.js`](planner/utils/planGenerator.js).
+
 ## Technology and verification
 
 The team built the mobile app with **React Native and Expo**. The planner uses the signed-in user's preferences to select exercises, schedules the sessions and saves session data to **Cloud Firestore**.
@@ -47,6 +51,6 @@ The exercise selection is a plain function with no database or network access, s
 
 ## Team credit
 
-Hustle Muscle was a collaborative AUT software development project. My individual contribution described here covers workout planning. The wider app, including onboarding, authentication, diet tracking and workout logging, reflects the team's combined work, and several of the screens shown above were built by my teammates. The source code is private because it is shared team work.
+Hustle Muscle was a collaborative AUT software development project. My individual contribution described here covers workout planning. The wider app, including onboarding, authentication, diet tracking and workout logging, reflects the team's combined work, and several of the screens shown above were built by my teammates. The full app's source is private because it is shared team work.
 
 [Taha Bazyar's engineering profile](https://github.com/tahabazyar)
